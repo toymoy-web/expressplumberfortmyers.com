@@ -14,7 +14,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&amp;family=Mulish:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
 :root{--denim:#2E4E7E;--denim-d:#203A60;--flame:#E8451E;--flame-d:#C43A16;--ink:#1C2430;--bg:#fff;--soft:#EFF3F9;--gray:#5A6270;--line:#DCE3EF}
@@ -129,6 +129,11 @@ footer .foot-social a{display:inline-block;margin:0 8px 8px 0;padding:6px 12px;b
 footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 @media(max-width:700px){footer .foot-social a{padding:5px 9px;font-size:12px;margin:0 6px 6px 0}}
 </style>
+<style id="native-body-dispatch-spacing">
+main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
+</style>
+<style id="batch8-visual-fit">main [data-body-dispatch-native]{background:#78263e!important;color:#fff!important}main [data-body-dispatch-native] :is(h2,h3,p){color:#fff!important;opacity:1!important}main [data-body-dispatch-native] a[href^="tel:"]{background:#fff!important;color:#78263e!important;border-color:#fff!important;opacity:1!important}</style>
+<style id="batch8-readback">@media(max-width:768px){.hamburger{min-width:44px;min-height:44px}}</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div>Fort Myers &amp; Lee County</div><div>Open 24/7 · <b>(903) 651-5125</b></div></div></div>
@@ -141,9 +146,7 @@ footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 <a href="/service-area/">Areas</a>
 <a class="btn small" href="tel:+19036515125">Call Now</a>
 </div>
-<button aria-expanded="false" aria-label="Open menu" class="hamburger" onclick="document.getElementById('mobmenu').classList.toggle('nav-open');this.setAttribute('aria-expanded', document.getElementById('mobmenu').classList.contains('nav-open'))">
-
-</button>
+<button aria-expanded="false" aria-label="Open menu" class="hamburger" onclick="document.getElementById('mobmenu').classList.toggle('nav-open');this.setAttribute('aria-expanded', document.getElementById('mobmenu').classList.contains('nav-open'))"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
 </div>
 <div class="mobile-menu" id="mobmenu">
 <a href="/hydro-jetting/">Hydro Jetting</a>
@@ -179,9 +182,11 @@ footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 <div class="tcard"><div class="era">1980s-2000s</div><h3>Mid-Growth Rings</h3><p>Concrete block homes on slab foundations, the dominant construction style across most of Lehigh Acres.</p></div>
 <div class="tcard"><div class="era">Recent Growth</div><h3>Southern &amp; Western Edges</h3><p>Newer subdivisions off Gunnery Road with modern PEX, still running on septic and well.</p></div>
 </div>
-<div class="kick" style="margin-top:30px;display:block">The Septic-And-Well Reality</div><h2>Why This Isn't Like Coastal Lee County</h2>
+<div class="midcta" data-body-dispatch-native="true"><div><h3>Septic Overdue Or Backing Up?</h3><p>Emergency pumping available.</p></div><a class="btn denim" href="tel:+19036515125">☎ Call Now</a></div>
+<div class="kick" style="margin-top:30px;display:block">The Septic-And-Well Reality</div>
+<h2>Why This Isn't Like Coastal Lee County</h2>
 <p class="body">A large share of Lehigh Acres homes have never had a proper septic inspection or pumping, and it's common to find tanks packed with sludge and drainfields under real stress by the time a backup finally gets our attention. On the water side, a large share of the community draws from private wells rather than treated municipal supply, and mineral-heavy well water here shortens the life of water heaters, fixture cartridges, and valve seats well before their rated lifespan. Heavy rainfall saturates the ground and puts additional pressure on drainage and septic systems already carrying decades of buildup, which is why backups often cluster right after a hard rain.</p>
-<div class="midcta"><div><h3>Septic Overdue Or Backing Up?</h3><p>Emergency pumping available.</p></div><a class="btn denim" href="tel:+19036515125">☎ Call Now</a></div>
+
 <div class="kick">If You Have A Burst Pipe Or Active Leak</div><h2>What To Do Right Now</h2>
 <ul class="checklist">
 <li>Shut off water at the main valve if you know where it is, then call our 24/7 emergency line.</li>

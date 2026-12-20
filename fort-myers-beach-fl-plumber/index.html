@@ -14,7 +14,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&amp;family=Mulish:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
 :root{--denim:#2E4E7E;--denim-d:#203A60;--flame:#E8451E;--flame-d:#C43A16;--ink:#1C2430;--bg:#fff;--soft:#EFF3F9;--gray:#5A6270;--line:#DCE3EF}
@@ -128,6 +128,11 @@ footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 .hero-photo{width:100%;max-height:440px;overflow:hidden}
 .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
 </style>
+<style id="native-body-dispatch-spacing">
+main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
+</style>
+<style id="batch8-visual-fit">main [data-body-dispatch-native]{background:#78263e!important;color:#fff!important}main [data-body-dispatch-native] :is(h2,h3,p){color:#fff!important;opacity:1!important}main [data-body-dispatch-native] a[href^="tel:"]{background:#fff!important;color:#78263e!important;border-color:#fff!important;opacity:1!important}</style>
+<style id="batch8-readback">@media(max-width:768px){.hamburger{min-width:44px;min-height:44px}}</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div>Fort Myers &amp; Lee County</div><div>Open 24/7 · <b>(903) 651-5125</b></div></div></div>
@@ -140,9 +145,7 @@ footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 <a href="/service-area/">Areas</a>
 <a class="btn small" href="tel:+19036515125">Call Now</a>
 </div>
-<button aria-expanded="false" aria-label="Open menu" class="hamburger" onclick="document.getElementById('mobmenu').classList.toggle('nav-open');this.setAttribute('aria-expanded', document.getElementById('mobmenu').classList.contains('nav-open'))">
-
-</button>
+<button aria-expanded="false" aria-label="Open menu" class="hamburger" onclick="document.getElementById('mobmenu').classList.toggle('nav-open');this.setAttribute('aria-expanded', document.getElementById('mobmenu').classList.contains('nav-open'))"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
 </div>
 <div class="mobile-menu" id="mobmenu">
 <a href="/hydro-jetting/">Hydro Jetting</a>
@@ -174,11 +177,13 @@ footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 <div class="kick">Getting There</div><h2>Island Plumbing Starts With Access</h2>
 <p class="body">Fort Myers Beach sits on Estero Island, a barrier island with seven miles of Gulf beach. Most trips from the mainland cross the Matanzas Pass Bridge on San Carlos Boulevard, and a second approach reaches the island from the south over the Big Carlos Pass Bridge. When traffic backs up on either approach, an emergency dispatch takes longer. We plan the route before we leave and give you an honest arrival window instead of a promise we cannot keep.</p>
 <p class="body">Hurricane Ian's storm surge in September 2022 damaged the majority of homes and businesses along the island, and the rebuild changed what plumbing looks like here. Many rebuilt properties are elevated, ground-level enclosures sit under raised homes, and condo risers and supply runs have been replaced in whole sections. New plumbing now sits next to older survivors along Estero Boulevard, and we check which is which before recommending a repair. Rebuilt properties are built under the Florida Building Code, Plumbing, which is based on the International Plumbing Code (IPC), so new work should be documented and inspected.</p>
-<div class="kick" style="margin-top:30px;display:block">Who Lives Here</div><h2>Rentals, Condos, And Part-Year Owners</h2>
+<div class="midcta" data-body-dispatch-native="true"><div><h3>Emergency On The Island?</h3><p>We plan the bridge route first and give you an honest arrival window.</p></div><a class="btn denim" href="tel:+19036515125">☎ Call Now</a></div>
+<div class="kick" style="margin-top:30px;display:block">Who Lives Here</div>
+<h2>Rentals, Condos, And Part-Year Owners</h2>
 <p class="body">The 2020 U.S. Census counted 5,582 residents and 3,106 households in town, and only 5.3 percent of those households had children. That profile points to a community of condos, vacation rentals, and second homes. A failed water heater between guest check-ins, a leak in a shared riser, or a dripping fixture in a unit that sits empty for weeks is a different job from a single-family house call. We coordinate with property managers and building staff, and we document what we find so owners who live elsewhere can see it.</p>
 <figure data-section-photo style="margin:20px 0 26px;max-width:min(100%,calc(100vw - 48px))"><img src="/images/section-photos/person-looking-near-the-base-of-a-tank-water-646d94767260.webp" alt="Person looking near the base of a tank water heater" width="1040" height="585" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px"/></figure>
 
-<div class="midcta"><div><h3>Emergency On The Island?</h3><p>We plan the bridge route first and give you an honest arrival window.</p></div><a class="btn denim" href="tel:+19036515125">☎ Call Now</a></div>
+
 <div class="kick" style="margin-top:30px;display:block">Salt, Docks, And Drains</div><h2>What The Island Environment Does To Pipes</h2>
 <p class="body">Outdoor showers, hose bibs, dock water lines, and irrigation connections take the salt air and humidity first, and corrosion at these exposed points is a steady source of small leaks. Calls cluster along Estero Boulevard from the Times Square area near Old San Carlos Boulevard to the quieter south end near the Big Carlos Pass Bridge, with the Mound House museum a landmark in between.</p>
 <p class="body">Ground-level garages and enclosures under elevated homes sometimes have floor drains and small pumps to move water out. If a pump alarms or will not shut off, our <a href="/sump-pump-repair-installation/">sump pump repair</a> service covers it. After any flooding, our separate service handles extraction and drying.</p>

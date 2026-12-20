@@ -14,7 +14,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&amp;family=Mulish:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
 :root{--denim:#2E4E7E;--denim-d:#203A60;--flame:#E8451E;--flame-d:#C43A16;--ink:#1C2430;--bg:#fff;--soft:#EFF3F9;--gray:#5A6270;--line:#DCE3EF}
@@ -126,6 +126,26 @@ footer .foot-social a{display:inline-block;margin:0 8px 8px 0;padding:6px 12px;b
 footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 @media(max-width:700px){footer .foot-social a{padding:5px 9px;font-size:12px;margin:0 6px 6px 0}}
 </style>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch8-visual-fit">.service-hero-early-call{display:none}@media(max-width:600px){.service-hero-early-call{display:block;margin:.55rem 0 .8rem}.service-hero-early-call a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.5rem .9rem;border:2px solid #fff;border-radius:.5rem;background:#78263e;color:#fff;font:inherit;font-weight:750;line-height:1.25;text-decoration:none}.service-hero-early-call a:focus-visible{outline:3px solid currentColor;outline-offset:3px}}</style>
+<style id="batch8-readback">@media(max-width:768px){.hamburger{min-width:44px;min-height:44px}}</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div>Fort Myers &amp; Lee County</div><div>Open 24/7 · <b>(903) 651-5125</b></div></div></div>
@@ -138,9 +158,7 @@ footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 <a href="/service-area/">Areas</a>
 <a class="btn small" href="tel:+19036515125">Call Now</a>
 </div>
-<button aria-expanded="false" aria-label="Open menu" class="hamburger" onclick="document.getElementById('mobmenu').classList.toggle('nav-open');this.setAttribute('aria-expanded', document.getElementById('mobmenu').classList.contains('nav-open'))">
-
-</button>
+<button aria-expanded="false" aria-label="Open menu" class="hamburger" onclick="document.getElementById('mobmenu').classList.toggle('nav-open');this.setAttribute('aria-expanded', document.getElementById('mobmenu').classList.contains('nav-open'))"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
 </div>
 <div class="mobile-menu" id="mobmenu">
 <a href="/hydro-jetting/">Hydro Jetting</a>
@@ -157,6 +175,8 @@ footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 <div>
 <div class="crumb"><a href="/">Home</a> / <a href="/plumbing-services/">Services</a> / Repiping &amp; Whole-Home Pipe Replacement</div>
 <h1>Repiping &amp; Whole-Home Pipe Replacement In Fort Myers, FL</h1>
+<div class="service-hero-early-call"><a href="tel:+19036515125">Call (903) 651-5125</a></div>
+<p class="service-hero-intake">When you call about repiping, tell us which rooms are affected and whether leaks or low pressure keep coming back.</p>
 <p>Full or partial repiping for homes with recurring leaks, corroded pipes, or outdated materials, with minimal disruption to walls and flooring.</p>
 <div class="chips"><span class="chip">Full &amp; partial repiping</span><span class="chip">PEX &amp; copper options</span></div>
 </div>
@@ -166,6 +186,20 @@ footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 <source srcset="/images/hero/repiping-whole-home-pipe-replacement-hero.webp" type="image/webp">
 <img alt="New pipe installed during a whole-home repiping project in Fort Myers, FL" fetchpriority="high" height="1067" loading="eager" src="/images/hero/repiping-whole-home-pipe-replacement-hero.jpg" width="1600"/>
 </source></picture></div>
+
+<section class="sec leadsmart-band"><div class="wrap">
+<section class="leadsmart-intake" id="leadsmart-intake-l2" aria-labelledby="leadsmart-intake-l2-title">
+<h2 id="leadsmart-intake-l2-title">Pinhole leaks and repeated copper-pipe repairs</h2>
+<p>Tell the plumber whether this is the first pinhole leak or one of several repairs on the same piping. Note where the earlier leaks appeared and whether you have noticed corrosion or discolored water. An isolated joint repair and a plan for recurring failures require different checks.</p>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Wondering whether to repipe?</strong><p class="body-dispatch-text">Tell us what keeps failing and whether the issue affects one room or the whole house.</p></div><a class="body-dispatch-call" href="tel:+19036515125">Call (903) 651-5125</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-r0" aria-labelledby="leadsmart-intake-r0-title">
+<h2 id="leadsmart-intake-r0-title">Repiping, corroded pipes and supply manifolds</h2>
+<p>Ask about whole-house repiping or replacing part of a failing copper, PEX, galvanized or polybutylene system. Note visible corrosion, previous breaks and whether the work includes pipe insulation or a water manifold replacement. If the material may be lead near the meter or public connection, identify the service line first and check who owns that part.</p>
+</section>
+</div></section>
 <section class="sec"><div class="wrap twocol">
 <div>
 <div class="bridge"><p><strong>Fixed one leak, and now there's another one somewhere else?</strong> When leaks keep showing up at different spots on aging pipe, patching each one individually stops making sense. Repiping replaces the failing pipe material throughout the home, or in the sections affected, instead of chasing one leak at a time as they appear.</p></div>

@@ -13,7 +13,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&amp;family=Mulish:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
 :root{--denim:#2E4E7E;--denim-d:#203A60;--flame:#E8451E;--flame-d:#C43A16;--ink:#1C2430;--bg:#fff;--soft:#EFF3F9;--gray:#5A6270;--line:#DCE3EF}
@@ -127,6 +127,11 @@ footer .foot-social a{display:inline-block;margin:0 8px 8px 0;padding:6px 12px;b
 footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 @media(max-width:700px){footer .foot-social a{padding:5px 9px;font-size:12px;margin:0 6px 6px 0}}
 </style>
+<style id="native-body-dispatch-spacing">
+main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
+</style>
+<style id="batch8-visual-fit">main [data-body-dispatch-native]{background:#78263e!important;color:#fff!important}main [data-body-dispatch-native] :is(h2,h3,p){color:#fff!important;opacity:1!important}main [data-body-dispatch-native] a[href^="tel:"]{background:#fff!important;color:#78263e!important;border-color:#fff!important;opacity:1!important}</style>
+<style id="batch8-readback">@media(max-width:768px){.hamburger{min-width:44px;min-height:44px}}</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div>Fort Myers &amp; Lee County</div><div>Open 24/7 · <b>(903) 651-5125</b></div></div></div>
@@ -139,9 +144,7 @@ footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 <a href="/service-area/">Areas</a>
 <a class="btn small" href="tel:+19036515125">Call Now</a>
 </div>
-<button aria-expanded="false" aria-label="Open menu" class="hamburger" onclick="document.getElementById('mobmenu').classList.toggle('nav-open');this.setAttribute('aria-expanded', document.getElementById('mobmenu').classList.contains('nav-open'))">
-
-</button>
+<button aria-expanded="false" aria-label="Open menu" class="hamburger" onclick="document.getElementById('mobmenu').classList.toggle('nav-open');this.setAttribute('aria-expanded', document.getElementById('mobmenu').classList.contains('nav-open'))"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
 </div>
 <div class="mobile-menu" id="mobmenu">
 <a href="/hydro-jetting/">Hydro Jetting</a>
@@ -168,11 +171,13 @@ footer .foot-social a:hover{color:var(--flame);border-color:var(--flame)}
 <div class="kick">About Cypress Lake</div><h2>A Large Community South Of Fort Myers</h2>
 <p class="body">Cypress Lake is an unincorporated community in central Lee County and a census-designated place. It lies about seven miles south of Fort Myers, the county seat. McGregor borders it to the west, Whiskey Creek to the north, and Villas to the east.</p>
 <p class="body">It had 13,727 residents at the 2020 census and 9,306 housing units, which makes it one of the larger communities in this part of Lee County. Because it is unincorporated, it is not part of the City of Fort Myers.</p>
-<div class="kick" style="margin-top:30px;display:block">Empty Homes And Hidden Leaks</div><h2>Plumbing Care For Homes That Sit Empty</h2>
+<div class="midcta" data-body-dispatch-native="true"><div><h3>Leak Or Water Heater Problem In Cypress Lake?</h3><p>Tell us your street and what you are seeing.</p></div><a class="btn denim" href="tel:+19036515125">☎ Call Now</a></div>
+<div class="kick" style="margin-top:30px;display:block">Empty Homes And Hidden Leaks</div>
+<h2>Plumbing Care For Homes That Sit Empty</h2>
 <p class="body">At the 2020 census, 22.8 percent of the housing units in Cypress Lake were vacant. Census vacancy covers more than seasonal homes, but plenty of Southwest Florida properties are lived in only part of the year. A leak in an empty house can run for weeks before anyone sees it.</p>
 <p class="body">General plumbing note: before leaving a home for an extended stay, shut off the main valve, turn the water heater to its vacation setting or off, and ask someone to check the house. On return, run each fixture and look under sinks for drips. Our articles on <a href="/blog/protect-plumbing-while-away/">protecting plumbing while you are away</a> and on <a href="/blog/water-bill-spike-hidden-leak/">a sudden water bill spike</a> explain the steps.</p>
 <p class="body">Plumbing work is governed by the Florida Building Code, Plumbing, which is based on the International Plumbing Code (IPC), and many jobs can require a permit from the building department with jurisdiction over your address. Cypress Lake is unincorporated, so permits there usually go through Lee County rather than the City of Fort Myers.</p>
-<div class="midcta"><div><h3>Leak Or Water Heater Problem In Cypress Lake?</h3><p>Tell us your street and what you are seeing.</p></div><a class="btn denim" href="tel:+19036515125">☎ Call Now</a></div>
+
 <div class="kick" style="margin-top:30px;display:block">Services</div><h2>Plumbing Services For Cypress Lake Homes</h2>
 <div class="boxgrid">
 <div class="sign"><h3>Leak Detection</h3><p>Pinpointing a hidden leak, including one that appeared while the house was empty. See <a href="/leak-detection/">leak detection</a>.</p></div>
