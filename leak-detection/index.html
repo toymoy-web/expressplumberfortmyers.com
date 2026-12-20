@@ -146,6 +146,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 <style id="batch8-visual-fit">@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 <style id="batch8-readback">@media(max-width:768px){.hamburger{min-width:44px;min-height:44px}}@media(max-width:600px){main > .sec:has(+ #body-dispatch){padding-bottom:20px}main > #body-dispatch + .sec{padding-top:22px}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.05rem,1.6vw,1.4rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div>Fort Myers &amp; Lee County</div><div>Open 24/7 · <b>(903) 651-5125</b></div></div></div>
@@ -186,15 +191,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <img alt="Plumber using leak detection equipment in a Fort Myers, FL home" fetchpriority="high" height="1067" loading="eager" src="/images/hero/leak-detection-hero.jpg" width="1600"/>
 </source></picture></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-l1" aria-labelledby="leadsmart-intake-l1-title">
 <h2 id="leadsmart-intake-l1-title">Hidden leaks, pipe joints and leaking shutoff valves</h2>
 <p>Call about leak detection in a kitchen or bathroom, a hidden line in a wall or ceiling, or a leak below ground. If it is a basement or outdoor pipe that needs repair, say where water appears. A high bill or meter movement with taps off can help locate a hidden leak. A leaking shutoff valve or pipe joint can also look like a larger line problem. Listening, electronic and thermal checks are possible methods, depending on the location.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need help finding a leak?</strong><p class="body-dispatch-text">Share where you first noticed water and whether it is still spreading.</p></div><a class="body-dispatch-call" href="tel:+19036515125">Call (903) 651-5125</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="bridge"><p><strong>Water bill went up and you don't know why?</strong> If the meter keeps running with every fixture in the house turned off, water is going somewhere you can't see, often under a slab, behind a wall, or underground between the meter and the house. That's exactly what leak detection is built to find without guessing or tearing into a wall to look.</p></div>
 <div class="kick">Why This Matters In Fort Myers</div><h2>The Local Cause</h2>

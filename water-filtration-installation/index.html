@@ -154,6 +154,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 <style id="batch8-visual-fit">.service-hero-early-call{display:none}@media(max-width:600px){.service-hero-early-call{display:block;margin:.55rem 0 .8rem}.service-hero-early-call a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.5rem .9rem;border:2px solid #fff;border-radius:.5rem;background:#78263e;color:#fff;font:inherit;font-weight:750;line-height:1.25;text-decoration:none}.service-hero-early-call a:focus-visible{outline:3px solid currentColor;outline-offset:3px}}@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 <style id="batch8-readback">@media(max-width:768px){.hamburger{min-width:44px;min-height:44px}}@media(max-width:600px){main > .sec:has(+ #body-dispatch){padding-bottom:20px}main > #body-dispatch + .sec{padding-top:22px}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.05rem,1.6vw,1.4rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div>Fort Myers &amp; Lee County</div><div>Open 24/7 · <b>(903) 651-5125</b></div></div></div>
@@ -195,15 +200,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <img alt="Whole-home water filtration system installed in a Fort Myers, FL home" fetchpriority="high" height="1067" loading="eager" src="/images/hero/water-filtration-installation-hero.jpg" width="1600"/>
 </source></picture></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
 <h2 id="leadsmart-intake-brand-title">Drinking-water filter label</h2>
 <p>iSpring and Waterdrop are examples of under-sink filter brands. For a whole-house system, describe the equipment at the main supply instead. The system type matters more than the label.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+19036515125">Call (903) 651-5125</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Why Homes Add Filtration</div><h2>What It Actually Solves</h2>
 <p class="body">Whole-home water filtration is different from a softener. A softener addresses mineral hardness specifically; filtration targets taste, odor, chlorine levels, and sediment that a softener alone won't touch. Some Fort Myers homes on well water also deal with sediment or mineral content that a whole-home filter handles better than a single under-sink unit. Filtration and softening are often installed together as a combined system when a household wants to address both hardness and taste or sediment concerns at once. Households relying heavily on bottled water for taste reasons often find a whole-home system pays for itself over time compared to ongoing bottled water costs.</p>

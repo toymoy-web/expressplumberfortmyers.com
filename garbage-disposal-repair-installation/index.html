@@ -144,6 +144,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 <style id="batch8-visual-fit">@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 <style id="batch8-readback">@media(max-width:768px){.hamburger{min-width:44px;min-height:44px}}@media(max-width:600px){main > .sec:has(+ #body-dispatch){padding-bottom:20px}main > #body-dispatch + .sec{padding-top:22px}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.05rem,1.6vw,1.4rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div>Fort Myers &amp; Lee County</div><div>Open 24/7 · <b>(903) 651-5125</b></div></div></div>
@@ -184,16 +189,18 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <img alt="Plumber repairing a garbage disposal under a kitchen sink in Fort Myers, FL" fetchpriority="high" height="1067" loading="eager" src="/images/hero/garbage-disposal-repair-installation-hero.jpg" width="1600"/>
 </source></picture></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-g0" aria-labelledby="leadsmart-intake-g0-title">
 <h2 id="leadsmart-intake-g0-title">Garbage disposal troubleshooting and removal</h2>
 <p>If the disposal hums, jams, leaks, smells bad or will not turn on, say which symptom came first. Mention if sink water also backs up, since a drain clog can look like a disposal fault. For repair, installation, replacement or removal, describe what is under the sink without reaching into the unit.</p>
 <p>InSinkErator and Moen are examples of disposal brands. Give the brand if the label is visible and tell us whether the sink backs up while the disposal is off. That can help distinguish the disposal from the drain.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Disposal stuck or leaking?</strong><p class="body-dispatch-text">Tell us if it hums, leaks or backs up while the motor is off.</p></div><a class="body-dispatch-call" href="tel:+19036515125">Call (903) 651-5125</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Common Issues We See</div><h2>What We Fix</h2>
 <p class="body">Garbage disposal calls in Fort Myers usually fall into a few categories: a unit that hums but won't spin, one that's leaking at the sink connection, or one that's simply gone dead. A humming disposal is often jammed rather than broken, and can sometimes be cleared without a full replacement. A leak at the connection is frequently the seal between the disposal and the sink flange failing, not the unit's motor, which is a repair rather than a replacement in most cases. Older units, especially those past 8 to 10 years of regular use, are also more likely to develop internal seal wear that leads to a leak even without any single triggering event.</p>

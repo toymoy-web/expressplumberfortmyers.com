@@ -146,6 +146,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 <style id="batch8-visual-fit">.service-hero-early-call{display:none}@media(max-width:600px){.service-hero-early-call{display:block;margin:.55rem 0 .8rem}.service-hero-early-call a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.5rem .9rem;border:2px solid #fff;border-radius:.5rem;background:#78263e;color:#fff;font:inherit;font-weight:750;line-height:1.25;text-decoration:none}.service-hero-early-call a:focus-visible{outline:3px solid currentColor;outline-offset:3px}}@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 <style id="batch8-readback">@media(max-width:768px){.hamburger{min-width:44px;min-height:44px}}@media(max-width:600px){main > .sec:has(+ #body-dispatch){padding-bottom:20px}main > #body-dispatch + .sec{padding-top:22px}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.05rem,1.6vw,1.4rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div>Fort Myers &amp; Lee County</div><div>Open 24/7 · <b>(903) 651-5125</b></div></div></div>
@@ -187,15 +192,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <img alt="Plumber diagnosing a slab leak in a Fort Myers, FL home" fetchpriority="high" height="1067" loading="eager" src="/images/hero/slab-leak-repair-hero.jpg" width="1600"/>
 </source></picture></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-l0" aria-labelledby="leadsmart-intake-l0-title">
 <h2 id="leadsmart-intake-l0-title">Slab leak detection and urgent repair</h2>
 <p>Call about slab leak detection, a known slab leak repair, or an emergency leak that is still spreading. Mention a warm patch underfoot, a sudden high water bill or a growing damp spot. Finding the line and choosing how to repair or reroute it are separate steps.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Suspect a leak under the floor?</strong><p class="body-dispatch-text">Describe the damp spot, warm patch or sound you noticed and when it started.</p></div><a class="body-dispatch-call" href="tel:+19036515125">Call (903) 651-5125</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="bridge"><p><strong>Warm spot on the floor, or water coming up under your flooring?</strong> That's one of the clearest signs of a slab leak, a leak in the water line running beneath the concrete foundation. It's not something you can see directly, and it's not something a standard plumber visit for a visible leak will find, which is why slab leak detection is its own dedicated service using specialized equipment.</p></div>
 <div class="kick">Why This Matters In Fort Myers</div><h2>Nearly Every Home Sits On A Slab</h2>
